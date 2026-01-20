@@ -1,0 +1,81 @@
+Date and Time: 11:19 AM, 16/01/2026
+========================================================
+Customer Name: 
+Account Number: 
+Transaction Type: Deposit
+Amount: 800.0
+Account Type: Savings Account
+Remarks: Transaction completed
+--------------------------------------------------------
+Date and Time: 15:49 PM, 17/01/2026
+========================================================
+Customer Name: Yousuf
+Account Number: ACC176864337790
+Transaction Type: Deposit
+Amount: 800.0
+Account Type: Current Account
+Remarks: Transaction completed
+--------------------------------------------------------
+Date and Time: 15:49 PM, 17/01/2026
+========================================================
+Customer Name: Yousuf
+Account Number: ACC176864337790
+Transaction Type: Account Creation
+Amount: 0.0
+Account Type: Current Account
+Remarks: Account created
+--------------------------------------------------------
+Date and Time: 22:27 PM, 17/01/2026
+========================================================
+Customer Name: Reshad
+Account Number: ACC176866726054
+Transaction Type: Deposit
+Amount: 600.0
+Account Type: Fixed Deposit Account
+Remarks: Transaction completed
+--------------------------------------------------------
+Date and Time: 22:27 PM, 17/01/2026
+========================================================
+Customer Name: Reshad
+Account Number: ACC176866726054
+Transaction Type: Withdraw
+Amount: 400.0
+Account Type: Fixed Deposit Account
+Remarks: Transaction completed
+--------------------------------------------------------
+Date and Time: 22:28 PM, 17/01/2026
+========================================================
+Customer Name: Reshad
+Account Number: ACC176866726054
+Transaction Type: Account Creation
+Amount: 0.0
+Account Type: Fixed Deposit Account
+Remarks: Account created
+--------------------------------------------------------
+Date and Time: 23:20 PM, 17/01/2026
+========================================================
+Customer Name: Reshad
+Account Number: ACC176867040635
+Transaction Type: Deposit
+Amount: 1000.0
+Account Type: Current Account
+Remarks: Transaction completed
+--------------------------------------------------------
+Date and Time: 23:20 PM, 17/01/2026
+========================================================
+Customer Name: Reshad
+Account Number: ACC176867040635
+Transaction Type: Withdraw
+Amount: 500.0
+Account Type: Current Account
+Remarks: Transaction completed
+--------------------------------------------------------
+Date and Time: 23:20 PM, 17/01/2026
+========================================================
+Customer Name: Reshad
+Account Number: ACC176867040635
+Transaction Type: Account Creation
+Amount: 0.0
+Account Type: Current Account
+Remarks: Account created
+--------------------------------------------------------
